@@ -1,0 +1,13 @@
+interface:
+  display_name: Partner collaboration
+  short_description: Combines the user's experience with the AI's expert perspective
+  default_prompt: Use $partnerska-spoluprace for a partner-style solution to this task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

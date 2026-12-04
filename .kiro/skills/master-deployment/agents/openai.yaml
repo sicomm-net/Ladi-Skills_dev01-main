@@ -1,0 +1,14 @@
+interface:
+  display_name: Master–Deployment
+  short_description: Portable and versioned AI products
+  default_prompt: Use $master-deployment when designing a portable and licensable
+    AI product.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

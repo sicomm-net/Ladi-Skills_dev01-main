@@ -2,8 +2,8 @@
 name: save-session
 description: >-
   Export and save the current conversation session as a formatted, collapsible
-  Markdown transcript with interactive <details><summary> turn blocks.
-  Use whenever the user asks to "save this session", "save session as <filename>",
+  Markdown transcript with interactive details/summary turn blocks.
+  Use whenever the user asks to "save this session", "save session as [filename]",
   or "export session".
 ---
 

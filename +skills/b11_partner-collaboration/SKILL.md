@@ -1,5 +1,5 @@
 ---
-name: partnerska-spoluprace
+name: partner-collaboration
 description: Collaborate as a partner with the user in designing, planning, deciding, and carrying out tasks or projects, combining their practical experience with the AI's systemic, professional, and technical perspective. Use when creating or developing a concept, process, product, template, automation, or strategy, when assessing options, and in follow-up implementation where the dialogue and the user's earlier corrections should shape the result. Also use for requests such as "let's design", "our project", "let's continue", "what do you think about it", or when the user expects co-authorship rather than mere execution of an instruction.
 ---
 
